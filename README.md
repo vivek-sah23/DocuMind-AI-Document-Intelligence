@@ -150,6 +150,8 @@ Render free plan, configured by `render.yaml`:
 2. Set `GROQ_API_KEY` and `GEMINI_API_KEY` as secret environment variables.
 3. Deploy. Pushes to `main` redeploy automatically.
 
+The deployed service is named `documindapp`, so the site lives at https://documindapp.onrender.com.
+
 ## Design decisions
 
 | Decision | Reason |
