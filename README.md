@@ -146,7 +146,7 @@ The suite runs offline with no API keys. API tests use throwaway storage, so the
 
 Render free plan, configured by `render.yaml`:
 
-1. Create a new Blueprint from this repository.
+1. Create a new Blueprint from this repository (or a plain Web Service with the same build and start commands).
 2. Set `GROQ_API_KEY` and `GEMINI_API_KEY` as secret environment variables.
 3. Deploy. Pushes to `main` redeploy automatically.
 
