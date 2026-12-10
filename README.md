@@ -2,7 +2,7 @@
 
 Upload any PDF, read it in the browser and ask questions about it. Every answer is grounded in the document and comes with an explanation, key points, a memory tip and links that open the PDF at the exact page.
 
-**Live demo:** https://documind-bhkl.onrender.com/ (free hosting, the first visit after idle can take about a minute to wake up)
+**Live demo:** https://documindapp.onrender.com/ (free hosting, the first visit after idle can take about a minute to wake up)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
@@ -29,7 +29,7 @@ Upload any PDF, read it in the browser and ask questions about it. Every answer 
 
 | Area | Details |
 |:---|:---|
-| Upload first | Empty start screen, drag and drop, instant preview while the file is indexed in the background |. File names with dashes, accents or non-Latin text preview correctly after a refresh. Markdown tables in answers render as styled, horizontally scrollable tables
+| Upload first | Empty start screen, drag and drop, instant preview while the file is indexed in the background. File names with dashes, accents or non-Latin text preview correctly after a refresh. Markdown tables in answers render as styled, horizontally scrollable tables |
 | Any PDF | Text PDFs, scans (OCR through Gemini vision, first 40 pages), no required `.pdf` extension, duplicates detected by SHA-256, clear errors for corrupt or password-protected files |
 | Study-friendly answers | Answer, explanation, key points, memory tip and sources in a fixed layout |
 | Tutor chat (default) | A conversation, not a form. It leads with the exact answer, then teaches from the basics in plain words, remembers earlier turns so "explain it simpler" or "what about the second one?" work, cites page links, and says so when the PDF does not cover something. Each reply suggests follow-up questions. Outside analogies are labelled as not from the document |
