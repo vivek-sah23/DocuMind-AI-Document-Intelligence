@@ -7,7 +7,7 @@ Upload any PDF, read it in the browser and ask questions about it. Every answer 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-exact_search-0467DF)
-![Tests](https://img.shields.io/badge/tests-81_passing-2ea043)
+[![tests](https://github.com/vivek-sah23/DocuMind-AI-Document-Intelligence/actions/workflows/tests.yml/badge.svg)](https://github.com/vivek-sah23/DocuMind-AI-Document-Intelligence/actions/workflows/tests.yml)
 ![Hosting](https://img.shields.io/badge/hosting-Render_free-46E3B7)
 
 <p align="center">
@@ -130,7 +130,7 @@ src/
   rag_pipeline.py      Retrieval, generation, citation validation
   document_manager.py  Registry, SHA-256 dedupe, deletion, stored PDFs
 static/                Landing page, app, styles, scripts
-tests/                 95 tests
+tests/                 98 tests
 render.yaml            Render blueprint
 ```
 
@@ -140,7 +140,7 @@ render.yaml            Render blueprint
 pytest
 ```
 
-The suite runs offline with no API keys. API tests use throwaway storage, so they never touch real uploads. Covered: validation (including password-protected and corrupt files), extraction and the OCR fallback and its page budget, chunking (no chunk spans two pages), FAISS add and delete, retrieval thresholds, deep-dive retrieval and parsing, citation validation, rate limiting, secret redaction, and the upload, status, preview, chat and delete flow.
+The suite runs offline with no API keys. API tests use throwaway storage, so they never touch real uploads. Covered: validation (including password-protected and corrupt files), extraction and the OCR fallback and its page budget, chunking (no chunk spans two pages), FAISS add and delete, retrieval thresholds, deep-dive retrieval and parsing, citation validation, rate limiting, secret redaction, and the upload, status, preview, chat and delete flow. The same suite runs on GitHub Actions for every push and pull request to `main`.
 
 ## Deployment
 
@@ -174,6 +174,10 @@ The deployed service is named `documindapp`, so the site lives at https://documi
 - **Audio.** Listen and Voice depend on the browser's speech voices, so the voice differs per device. Deep dive answers are limited to what the retrieved passages say, so a very broad topic may need a follow-up question.
 - **Cold start.** The free service sleeps when idle and takes about a minute to wake.
 - **Threshold.** 0.25 is a reasonable starting point for MiniLM cosine scores. Tune it on your own documents.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE) for the full text.
 
 ---
 
